@@ -1,0 +1,45 @@
+body{
+  font-family: Arial;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+h1{
+  background:#222;
+  color:white;
+  padding:20px;
+}
+
+input, button{
+  margin:5px;
+  padding:10px;
+  border-radius:5px;
+}
+
+button{
+  background:#ff5722;
+  border:none;
+  color:white;
+  cursor:pointer;
+}
+
+#menu, #cart, #foodList, #categories{
+  margin:20px auto;
+  max-width:600px;
+  text-align: center;
+}
+
+.food-item{
+  border:1px solid gray;
+  padding:10px;
+  margin:10px;
+  display:inline-block;
+  width:150px;
+  border-radius:10px;
+  background:white;
+}
+
+.food-item img{
+  width:100%;
+  border-radius:10px;
+}

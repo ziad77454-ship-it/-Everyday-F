@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>لوحة تحكم المطعم</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>لوحة تحكم المطعم</h1>
+
+<input type="password" id="adminPass" placeholder="كلمة السر">
+<button onclick="login()">دخول</button>
+
+<div id="adminPanel" style="display:none;">
+
+<h2>أضف وجبة جديدة</h2>
+
+<input id="foodName" placeholder="اسم الأكلة">
+<input id="foodPrice" placeholder="السعر">
+<input id="foodCategory" placeholder="التصنيف">
+<input id="foodImage" placeholder="رابط الصورة">
+
+<button onclick="addFood()">إضافة</button>
+
+<h2>قائمة الأكلات الحالية</h2>
+<div id="foodList"></div>
+
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
